@@ -10,7 +10,7 @@
     "author": "Moheeb Zara <moheeb.zara@signalwire.com>",
     "license": "ISC",
     "dependencies": {
-      "@signalwire/node": "^2.4.0",
+      "@signalwire/node": "^3.0.5",
       "dotenv": "^16.0.0"
     }
   }
